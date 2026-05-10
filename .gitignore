@@ -24,11 +24,13 @@ dist/
 *.safetensors
 *.ckpt
 
-# Model indexes
-*.jsonl
-*.json
-
 # Misc
 .DS_Store
 .idea/
 .vscode/
+
+# Model output folders — hosted on HuggingFace instead
+plato_gguf/
+plato-checkpoints/
+plato/
+unsloth_compiled_cache/
